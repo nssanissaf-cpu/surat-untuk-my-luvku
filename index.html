@@ -1,0 +1,88 @@
+ 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Love for Nisa ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="flower flower-one">✿</div>
+  <div class="flower flower-two">❀</div>
+  <div class="flower flower-three">🌷</div>
+
+  <main class="container">
+
+    <section class="welcome">
+      <p class="small">A LITTLE GIFT FOR SOMEONE SPECIAL</p>
+      <h1>For My<br><span>Dearest Nisa</span> ♡</h1>
+      <p class="subtitle">
+        A little place filled with love, flowers, and memories.
+      </p>
+
+      <div class="decoration">୨୧ ───── 🌷 ───── ୨୧</div>
+
+      <button class="main-button" onclick="showLetters()">
+        Open Your Letters ♡
+      </button>
+
+      <div class="music">
+        <audio id="music" loop>
+          <source src="lagu.mp3"type="audio/mpeg">
+        </audio>
+        <button id="musicButton" onclick="toggleMusic()">
+          ♫ Play Our Music
+        </button>
+      </div>
+    </section>
+
+    <section id="letters" class="letters hidden">
+      <p class="small">SOMETHING FROM MY HEART</p>
+      <h2>Little Letters For You</h2>
+      <p class="subtitle">Choose an envelope to open ♡</p>
+
+      <div class="letter-list">
+        <button class="envelope" onclick="openLetter(0)">
+          <span>💌</span>
+          <strong>01. A Letter For My Love</strong>
+          <small>A little apology and lots of love.</small>
+        </button>
+
+        <button class="envelope" onclick="openLetter(1)">
+          <span>💌</span>
+          <strong>02. Why I'm Grateful</strong>
+          <small>I'm so lucky to have you.</small>
+        </button>
+
+        <button class="envelope" onclick="openLetter(2)">
+          <span>💌</span>
+          <strong>03. A Love That I Want To Cherish</strong>
+          <small>Something I want you to know.</small>
+        </button>
+
+        <button class="envelope" onclick="openLetter(3)">
+          <span>💌</span>
+          <strong>04. Thank You For Being Mine</strong>
+          <small>One last letter for you.</small>
+        </button>
+      </div>
+
+      <div id="letterDisplay" class="paper hidden">
+        <div class="paper-flower">🌷 ✿ 🌷</div>
+        <h2 id="letterTitle"></h2>
+        <div id="letterContent"></div>
+        <button class="back-button" onclick="closeLetter()">
+          ← Back to letters
+        </button>
+      </div>
+
+      <p class="footer">Made with love by Atin ♡</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
